@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="7" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-28T17:39:05 IST" name="Default suite" finished-at="2025-12-28T17:46:51 IST" duration-ms="466237">
+    <groups>
+    </groups>
+    <test started-at="2025-12-28T17:39:05 IST" name="Default test" finished-at="2025-12-28T17:46:51 IST" duration-ms="466237">
+      <class name="testdetails.YoFruitsFullTest">
+        <test-method is-config="true" signature="preCondition()[pri:0, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:39:05 IST" name="preCondition" finished-at="2025-12-28T17:39:25 IST" duration-ms="19992" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- preCondition -->
+        <test-method is-config="true" signature="initPages()[pri:0, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:39:25 IST" name="initPages" finished-at="2025-12-28T17:39:25 IST" duration-ms="232" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- initPages -->
+        <test-method signature="customerRegistrationTest()[pri:1, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:39:25 IST" name="customerRegistrationTest" finished-at="2025-12-28T17:40:56 IST" duration-ms="90327" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- customerRegistrationTest -->
+        <test-method signature="verifyLogin()[pri:2, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:40:56 IST" name="verifyLogin" finished-at="2025-12-28T17:42:18 IST" duration-ms="82584" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method signature="brokenLinksValidation()[pri:3, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:42:18 IST" name="brokenLinksValidation" finished-at="2025-12-28T17:44:56 IST" duration-ms="157762" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- brokenLinksValidation -->
+        <test-method signature="verifyCategoryAndAddToCartTest()[pri:4, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:44:56 IST" name="verifyCategoryAndAddToCartTest" finished-at="2025-12-28T17:45:06 IST" duration-ms="9503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyCategoryAndAddToCartTest -->
+        <test-method signature="testCartActions()[pri:5, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:45:06 IST" name="testCartActions" finished-at="2025-12-28T17:46:50 IST" duration-ms="103866" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testCartActions -->
+        <test-method signature="pageScreenshotTest()[pri:6, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:46:50 IST" name="pageScreenshotTest" finished-at="2025-12-28T17:46:50 IST" duration-ms="791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageScreenshotTest -->
+        <test-method signature="elementScreenshotTest()[pri:7, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:46:50 IST" name="elementScreenshotTest" finished-at="2025-12-28T17:46:51 IST" duration-ms="426" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- elementScreenshotTest -->
+        <test-method is-config="true" signature="postCondition()[pri:0, instance:testdetails.YoFruitsFullTest@4e08711f]" started-at="2025-12-28T17:46:51 IST" name="postCondition" finished-at="2025-12-28T17:46:51 IST" duration-ms="505" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- postCondition -->
+      </class> <!-- testdetails.YoFruitsFullTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
